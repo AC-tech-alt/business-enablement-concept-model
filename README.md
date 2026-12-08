@@ -1,12 +1,12 @@
 # Business Enablement Concept Model
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
-[![Status](https://img.shields.io/badge/status-pre--alpha-orange.svg)](#what-this-is-not-yet)
+[![Status](https://img.shields.io/badge/status-concept%20model%20v1-blue.svg)](#what-this-is-not-yet)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 
 A shared, plain-language model of how a strategic priority moves from problem to sustained business impact inside a matrixed operating environment — the kind of environment where a "business enablement" function (Business, Operations, Technology/Data, Domain Specialists, and Field all touching the same initiative) is responsible for turning strategy into adopted, value-producing execution.
 
-**Status: early / pre-alpha.** This is a first pass at defining the concepts, relationships, and rules in plain language, before any of it becomes a formal schema. It is meant to be stress-tested against real initiatives, not treated as finished.
+**Status: version 1.** This defines the concepts, relationships and rules in plain language, ahead of any formal schema. It is meant to be tested against real initiatives, and feedback is welcome.
 
 ## Why this exists
 
